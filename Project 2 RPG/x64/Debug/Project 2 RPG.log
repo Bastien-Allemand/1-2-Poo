@@ -1,0 +1,4 @@
+﻿  GameManager.cpp
+C:\Users\Utilisateur\source\repos\Bastien-Allemand\Project-2-RPGTRUE-W.I.P-\Project 2 RPG\GameManager.cpp(214,1): warning C4715: 'GameManager::GetPlayery' : les chemins de contrôle ne retournent pas tous une valeur
+C:\Users\Utilisateur\source\repos\Bastien-Allemand\Project-2-RPGTRUE-W.I.P-\Project 2 RPG\GameManager.cpp(199,1): warning C4715: 'GameManager::GetPlayerx' : les chemins de contrôle ne retournent pas tous une valeur
+  Project 2 RPG.vcxproj -> C:\Users\Utilisateur\Source\Repos\Bastien-Allemand\Project-2-RPGTRUE-W.I.P-\x64\Debug\Project 2 RPG.exe
